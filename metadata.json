@@ -1,0 +1,6 @@
+{
+  "name": "Monster Crash: Universal Tour",
+  "description": "A 2D multiplayer kaiju city-smashing platformer inspired by Rampage 2: Universal Tour with local co-op and real-time online rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
